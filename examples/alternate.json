@@ -1,0 +1,46 @@
+{
+  "actions": [
+    "ui_cancel"
+  ],
+  "after": {
+    "buttons": [
+      "Continue"
+    ],
+    "focus": "",
+    "key": "5d93ec5664f256f59499f659488837df7e93d58b9b6513c87e81d1196672231e",
+    "modals": [],
+    "visible": [
+      ".",
+      "Continue"
+    ]
+  },
+  "before": {
+    "buttons": [
+      "Continue",
+      "ResumePanel/Dismiss"
+    ],
+    "focus": "ResumePanel/Dismiss",
+    "key": "0f46198320240570a5db9826aaa27cefd1147eee30962ef3a2dfe89268239d9b",
+    "modals": [
+      "ResumePanel"
+    ],
+    "visible": [
+      ".",
+      "Continue",
+      "ResumePanel",
+      "ResumePanel/Dismiss"
+    ]
+  },
+  "mode": "explore",
+  "reason": "Last modal closed; settled menu has enabled focusable buttons but no focus owner.",
+  "scene": "res://tests/alternate.tscn",
+  "schema_version": 1,
+  "stats": {
+    "deepest": 1,
+    "replayed_actions": 0,
+    "resets": 6,
+    "states": 2,
+    "transitions": 6
+  },
+  "status": "fault"
+}

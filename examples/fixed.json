@@ -1,0 +1,14 @@
+{
+  "mode": "explore",
+  "reason": "Exhausted the reachable observed graph; no matching transition.",
+  "scene": "res://demo/fixed.tscn",
+  "schema_version": 1,
+  "stats": {
+    "deepest": 3,
+    "replayed_actions": 30,
+    "resets": 24,
+    "states": 4,
+    "transitions": 24
+  },
+  "status": "clear"
+}

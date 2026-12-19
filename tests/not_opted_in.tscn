@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/not_opted_in.gd" id="1"]
+
+[node name="NotOptedIn" type="Control"]
+script = ExtResource("1")
+
+[node name="TaggedChild" type="Control" parent="." groups=["focus_scout_fixture"]]

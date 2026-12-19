@@ -1,0 +1,14 @@
+{
+  "mode": "explore",
+  "reason": "max_depth reached with boundary states unexpanded.",
+  "scene": "res://demo/broken.tscn",
+  "schema_version": 1,
+  "stats": {
+    "deepest": 2,
+    "replayed_actions": 6,
+    "resets": 12,
+    "states": 4,
+    "transitions": 12
+  },
+  "status": "bounded"
+}

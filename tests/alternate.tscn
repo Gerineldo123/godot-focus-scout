@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/alternate.gd" id="1"]
+
+[node name="ResumeScreen" type="Control" groups=["focus_scout_fixture"]]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 300.0
+script = ExtResource("1")
+
+[node name="Continue" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 180.0
+offset_bottom = 55.0
+text = "Continue"
+
+[node name="ResumePanel" type="Panel" parent="." groups=["focus_scout_modal"]]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 80.0
+offset_right = 370.0
+offset_bottom = 220.0
+
+[node name="Dismiss" type="Button" parent="ResumePanel"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 35.0
+offset_right = 140.0
+offset_bottom = 70.0
+text = "Dismiss"

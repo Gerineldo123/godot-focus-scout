@@ -1,0 +1,22 @@
+; Original demo project for Focus Scout. Open this file in Godot.
+config_version=5
+
+[application]
+config/name="Focus Scout · 手柄巡检"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+run/main_scene="res://addons/focus_scout/runner.tscn"
+
+[display]
+window/size/viewport_width=940
+window/size/viewport_height=650
+window/size/window_width_override=940
+window/size/window_height_override=650
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/focus_scout/plugin.cfg")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.055, 0.078, 0.12, 1)

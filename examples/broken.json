@@ -1,0 +1,75 @@
+{
+  "actions": [
+    "ui_down",
+    "ui_accept",
+    "ui_accept"
+  ],
+  "after": {
+    "buttons": [
+      "Card/Content/Help",
+      "Card/Content/Settings",
+      "Card/Content/Start"
+    ],
+    "focus": "",
+    "key": "d0ef3a77da9c04cc399fb6ef57ea6b0c0602c9c8b2ae5232c9b7adcbc1f5a0bc",
+    "modals": [],
+    "visible": [
+      ".",
+      "Background",
+      "Card",
+      "Card/Content",
+      "Card/Content/Gap",
+      "Card/Content/Help",
+      "Card/Content/Hint",
+      "Card/Content/Settings",
+      "Card/Content/Start",
+      "Card/Content/Status",
+      "Card/Content/Tag",
+      "Card/Content/Title"
+    ]
+  },
+  "before": {
+    "buttons": [
+      "SettingsModal/Dialog/DialogContent/Close"
+    ],
+    "focus": "SettingsModal/Dialog/DialogContent/Close",
+    "key": "1eb23f8fb876d6676d7a20585a0097b3002fb910ed6edb7f070df9c1041917d4",
+    "modals": [
+      "SettingsModal"
+    ],
+    "visible": [
+      ".",
+      "Background",
+      "Card",
+      "Card/Content",
+      "Card/Content/Gap",
+      "Card/Content/Help",
+      "Card/Content/Hint",
+      "Card/Content/Settings",
+      "Card/Content/Start",
+      "Card/Content/Status",
+      "Card/Content/Tag",
+      "Card/Content/Title",
+      "SettingsModal",
+      "SettingsModal/Dialog",
+      "SettingsModal/Dialog/DialogContent",
+      "SettingsModal/Dialog/DialogContent/Close",
+      "SettingsModal/Dialog/DialogContent/Hint",
+      "SettingsModal/Dialog/DialogContent/Tag",
+      "SettingsModal/Dialog/DialogContent/Title",
+      "SettingsModal/Shade"
+    ]
+  },
+  "mode": "explore",
+  "reason": "Last modal closed; settled menu has enabled focusable buttons but no focus owner.",
+  "scene": "res://demo/broken.tscn",
+  "schema_version": 1,
+  "stats": {
+    "deepest": 3,
+    "replayed_actions": 28,
+    "resets": 23,
+    "states": 4,
+    "transitions": 23
+  },
+  "status": "fault"
+}
